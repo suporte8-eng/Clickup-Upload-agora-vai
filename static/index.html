@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de arquivo Doutor IA</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=7">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <div class="logo">
+                Conversor de arquivo <span class="orange-text">Doutor IA</span>
+            </div>
+            <div class="status-badge" id="global-status">
+                <span class="dot"></span> STANDBY
+            </div>
+        </header>
+
+        <main>
+            <section class="top-row">
+                <div class="card stats-card">
+                    <h3>Progresso Geral</h3>
+                    <canvas id="statsChart"></canvas>
+                    <div id="current-task" class="hidden" style="width: 100%; margin-top: 20px; text-align: center;">
+                        <p>Processando: <strong id="file-name" style="color: var(--primary);">-</strong></p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <p id="stage-name" class="text-small">Extraindo texto...</p>
+                    </div>
+                </div>
+                <div class="card control-card">
+                    <h3>Controles</h3>
+                    <div class="btn-group">
+                        <button id="btn-start" class="btn btn-primary">Iniciar</button>
+                        <button id="btn-pause" class="btn btn-secondary">Pausar</button>
+                        <button id="btn-reset" class="btn btn-danger">Reiniciar</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="middle-row">
+                <div class="card review-card hidden" id="review-section">
+                    <h3>⚠️ Ação Requerida (Arquivos Incompatíveis)</h3>
+                    <table id="review-list">
+                        <thead>
+                            <tr>
+                                <th>Arquivo</th>
+                                <th>Motivo</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+
+                <div class="card list-card">
+                    <h3>Fila de Processamento</h3>
+                    <table id="file-list">
+                        <thead>
+                            <tr>
+                                <th>Arquivo</th>
+                                <th>Status</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Arquivos injetados aqui -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="settings-row">
+                <div class="card config-card"
+                    style="display: flex; gap: 0; align-items: stretch; overflow: hidden; padding: 0; min-height: 500px;">
+
+                    <!-- Lado Esquerdo: Mapa de Nós -->
+                    <div class="workflow-map"
+                        style="flex: 1; border-right: 1px solid var(--glass-border); padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 15px; overflow-y: auto; background: rgba(0,0,0,0.2);">
+                        <h3 style="align-self: flex-start; margin-bottom: 5px;">Fluxo da Automação</h3>
+
+                        <div class="wf-node active" data-node="entrada">
+                            <span class="wf-icon">📂</span> 1. Origem
+                        </div>
+                        <div class="wf-arrow">↓</div>
+
+                        <div class="wf-node" data-node="compatibilidade">
+                            <span class="wf-icon">🔍</span> 2. Filtro Veículo
+                        </div>
+                        <div class="wf-arrow">↓</div>
+
+                        <div class="wf-node" data-node="ia">
+                            <span class="wf-icon">🧠</span> 3. Analisador IA
+                        </div>
+                        <div class="wf-arrow">↓</div>
+
+                        <div class="wf-node" data-node="glossario">
+                            <span class="wf-icon">📝</span> 4. Conversor Termos
+                        </div>
+                        <div class="wf-arrow">↓</div>
+
+                        <div class="wf-node" data-node="clickup">
+                            <span class="wf-icon">🎯</span> 5. Destino (ClickUp)
+                        </div>
+                    </div>
+
+                    <!-- Lado Direito: Propriedades do Nó Selecionado -->
+                    <div class="workflow-props"
+                        style="flex: 2; padding: 30px; overflow-y: auto; background: transparent;">
+                        <h3 style="border-bottom: 1px solid var(--glass-border); padding-bottom: 15px; margin-bottom: 25px;"
+                            id="props-title">Propriedades: Origem</h3>
+
+                        <!-- Painel 1: Entrada -->
+                        <div id="node-entrada" class="node-panel">
+                            <label>Pasta Origem (Leitura .PDF)</label>
+                            <input type="text" id="config-source-dir" placeholder="Ex: C:\teste_n8n\entrada">
+
+                            <label>Pasta Destino (Processados .TXT)</label>
+                            <input type="text" id="config-processed-dir" placeholder="Ex: C:\teste_n8n\Processados">
+
+                            <label>Pasta de Quarentena (Revisar/Erros)</label>
+                            <input type="text" id="config-revisar-dir" placeholder="Ex: C:\teste_n8n\Revisar">
+
+                            <label>Pasta de Listas de Chassi (>100 págs ou Chassi Múltiplo)</label>
+                            <input type="text" id="config-chassi-dir" placeholder="Ex: O:\Suporte Técnico\lista chassi">
+
+                            <div class="badge sucesso" style="display: inline-block; margin-top: 10px;">Monitoramento
+                                Ativo</div>
+                            <p class="text-small" style="margin-top: 10px;">O sistema varre a pasta origem eternamente
+                                enquanto estiver Iniciado e move os arquivos para seus respectivos destinos de acordo
+                                com o fluxo.</p>
+                        </div>
+
+                        <!-- Painel 2: Filtro -->
+                        <div id="node-compatibilidade" class="node-panel hidden">
+                            <div class="review-card" style="padding: 15px; border-radius: 12px; margin-bottom: 20px;">
+                                <label
+                                    style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: white; margin: 0;">
+                                    <input type="checkbox" id="config-enable-filter"
+                                        style="width: auto; margin: 0; padding: 0;">
+                                    Ativar Filtro Rigoroso (Veículo/Ano)
+                                </label>
+                                <p class="text-small" style="margin-top: 8px; margin-bottom: 0;">Desmarque para ignorar
+                                    totalmente a verificação em texto e passar tudo para a IA.</p>
+                            </div>
+
+                            <label>Veículo Alvo Requerido</label>
+                            <input type="text" id="config-target-vehicle" placeholder="Ex: Chevrolet Onix">
+
+                            <label>Faixa de Ano (Filtro numérico)</label>
+                            <input type="text" id="year-range" placeholder="Ex: 2020-2026">
+                        </div>
+
+                        <!-- Painel 3: IA -->
+                        <div id="node-ia" class="node-panel hidden">
+                            <div class="review-card" style="padding: 15px; border-radius: 12px; margin-bottom: 20px;">
+                                <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: white; margin: 0;">
+                                    <input type="checkbox" id="config-enable-ai" style="width: auto; margin: 0; padding: 0;">
+                                    Ativar Processamento de IA e Glossário
+                                </label>
+                                <p class="text-small" style="margin-top: 8px; margin-bottom: 0;">Desmarque para enviar apenas o PDF original capturado nas etapas anteriores para o ClickUp, sem nenhuma análise de IA ou tradução de termos.</p>
+                            </div>
+
+                            <div style="display: flex; gap: 15px; margin-bottom: 16px;">
+                                <div style="flex: 1;">
+                                    <label>Provedor de IA</label>
+                                    <select id="config-ai-provider"
+                                        style="width: 100%; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); padding: 14px; color: white; border-radius: 12px; font-family: inherit; font-size: 14px; outline: none; appearance: none;">
+                                        <option value="groq">Groq (Rápido/Gratuito)</option>
+                                        <option value="openai">OpenAI (GPT-4o, etc)</option>
+                                        <option value="gemini">Gemini (Google)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div id="groq-auth-section">
+                                <label>Groq API Key (Autenticação)</label>
+                                <input type="text" id="api-groq" placeholder="Sua Chave API Groq">
+                            </div>
+                            
+                            <div id="openai-auth-section" class="hidden">
+                                <label>OpenAI API Key (Autenticação)</label>
+                                <input type="password" id="api-openai" placeholder="sk-...">
+                            </div>
+                            
+                            <div id="gemini-auth-section" class="hidden">
+                                <label>Gemini API Key (Autenticação)</label>
+                                <input type="password" id="api-gemini" placeholder="AIzaSy...">
+                            </div>
+
+                            <div style="display: flex; gap: 15px; margin-bottom: 16px;">
+                                <div style="flex: 2;">
+                                    <label>Modelo IA (Linguagem)</label>
+                                    <select id="config-ai-model"
+                                        style="width: 100%; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); padding: 14px; color: white; border-radius: 12px; font-family: inherit; font-size: 14px; outline: none; appearance: none;">
+                                        <!-- Populado via JS dependendo do provedor -->
+                                    </select>
+                                </div>
+                                <div style="flex: 1;">
+                                    <label>Temperatura</label>
+                                    <input type="number" id="config-ai-temp" min="0" max="1" step="0.1" value="0.1"
+                                        placeholder="0.1 a 1.0">
+                                </div>
+                            </div>
+
+                            <label>Engenharia de Prompt Principal</label>
+                            <textarea id="prompt-area" rows="12"
+                                style="font-family: monospace; font-size: 13px; line-height: 1.5;"></textarea>
+                        </div>
+
+                        <!-- Painel 4: Glossário -->
+                        <div id="node-glossario" class="node-panel hidden">
+                            <p class="text-small" style="margin-bottom: 15px;">Substituições textuais feitas por Regex
+                                logo após a geração da IA. Útil para mascarar termos padrão do cliente.</p>
+
+                            <div class="glossary-table-container"
+                                style="max-height: 300px; overflow-y: auto; border: 1px solid var(--glass-border); border-radius: 8px;">
+                                <table id="glossary-table" style="margin-top: 0; width: 100%;">
+                                    <thead style="position: sticky; top: 0; background: var(--bg); z-index: 1;">
+                                        <tr>
+                                            <th>Original (DE)</th>
+                                            <th>Substituto (PARA)</th>
+                                            <th style="width: 60px; text-align: center;">Ação</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="glossary-tbody">
+                                        <!-- Regras injetadas via JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                            <button type="button" id="btn-add-term" class="btn btn-secondary"
+                                style="margin-top: 15px; width: 100%; border-style: dashed;">+ Adicionar Nova
+                                Regra</button>
+                        </div>
+
+                        <!-- Painel 5: ClickUp -->
+                        <div id="node-clickup" class="node-panel hidden">
+                            <label>ClickUp Token Pessoal</label>
+                            <input type="password" id="api-clickup" placeholder="pk_...">
+
+                            <label>ID da Lista Destino (List ID)</label>
+                            <input type="text" id="api-clickup-list" placeholder="Ex: 90150385920">
+
+                            <label>ID da Tarefa Pai (Parent ID)</label>
+                            <input type="text" id="api-clickup-parent" placeholder="Ex: 86bxt8k5n">
+
+                            <label>Tags do ClickUp (separadas por vírgula)</label>
+                            <input type="text" id="api-clickup-tags" placeholder="Ex: Processado, Automático">
+
+                            <label>Link do Anexo (URL fixa)</label>
+                            <input type="text" id="api-clickup-link" placeholder="Ex: https://dashboard.schiavo.com">
+
+                            <label>Mensagem Base da Descrição (Topo da tarefa)</label>
+                            <textarea id="api-clickup-description" rows="3" placeholder="Ex: Processado via Schiavo Dashboard."></textarea>
+                        </div>
+
+                        <div style="margin-top: 40px; display: flex; justify-content: flex-end;">
+                            <button type="button" id="btn-save" class="btn btn-primary"
+                                style="width: 100%; font-size: 16px; padding: 16px;">Salvar Alterações do Nó</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 Direitos Reservados - Schiavo
+        </footer>
+    </div>
+    <script src="/static/js/app.js?v=16"></script>
+</body>
+
+</html>

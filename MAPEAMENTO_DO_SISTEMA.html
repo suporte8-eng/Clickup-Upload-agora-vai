@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapeamento do Sistema – Doutor IA Automação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0d0d0f;
+            --card: #1a1a1f;
+            --border: rgba(255,255,255,0.1);
+            --primary: #e8700a;
+            --primary-soft: rgba(232,112,10,0.15);
+            --green: #28a745;
+            --red: #dc3545;
+            --blue: #3a8fb5;
+            --blue-soft: rgba(58,143,181,0.15);
+            --text-muted: rgba(255,255,255,0.5);
+            --text: rgba(255,255,255,0.9);
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 40px 24px;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .page-header h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .page-header h1 span { color: var(--primary); }
+        .page-header p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+
+        .sections { display: flex; flex-direction: column; gap: 50px; max-width: 1200px; margin: 0 auto; }
+
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .grid { display: grid; gap: 16px; }
+        .grid-3 { grid-template-columns: repeat(3, 1fr); }
+        .grid-2 { grid-template-columns: repeat(2, 1fr); }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+        }
+        .card h4 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .card p, .card li {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+        .card ul { list-style: disc; padding-left: 18px; }
+
+        .file-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 4px 10px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-family: monospace;
+            margin-bottom: 10px;
+        }
+        .file-badge.orange { border-color: var(--primary); color: var(--primary); }
+
+        .tag {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-right: 4px;
+            margin-bottom: 6px;
+        }
+        .tag-green { background: rgba(40,167,69,0.2); color: var(--green); }
+        .tag-red   { background: rgba(220,53,69,0.2); color: var(--red); }
+        .tag-blue  { background: var(--blue-soft); color: var(--blue); }
+        .tag-orange{ background: var(--primary-soft); color: var(--primary); }
+
+        .flow {
+            display: flex;
+            align-items: stretch;
+            gap: 0;
+            overflow-x: auto;
+            padding-bottom: 8px;
+        }
+        .flow-step {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 18px 20px;
+            min-width: 160px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .flow-step .icon { font-size: 2rem; margin-bottom: 8px; }
+        .flow-step .num {
+            font-size: 0.7rem;
+            color: var(--primary);
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+        .flow-step .label { font-size: 0.85rem; font-weight: 600; }
+        .flow-step .sub { font-size: 0.72rem; color: var(--text-muted); margin-top: 4px; }
+        .flow-arrow {
+            display: flex;
+            align-items: center;
+            padding: 0 8px;
+            color: var(--primary);
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.83rem;
+        }
+        th {
+            background: rgba(255,255,255,0.05);
+            color: var(--text-muted);
+            font-weight: 600;
+            text-align: left;
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--border);
+        }
+        td {
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+        td code {
+            background: rgba(255,255,255,0.07);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: var(--primary);
+        }
+
+        .env-key {
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: #7de8a0;
+        }
+        .env-val {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .btn-map { display: flex; flex-direction: column; gap: 10px; }
+        .btn-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px 16px;
+        }
+        .btn-row .btn-label {
+            min-width: 130px;
+        }
+        .btn-label strong {
+            display: block;
+            font-size: 0.85rem;
+            color: white;
+            margin-bottom: 2px;
+        }
+        .btn-label small {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+        }
+        .btn-row p {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .startup-box {
+            border: 1px solid var(--primary);
+            background: var(--primary-soft);
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .startup-box h4 { color: var(--primary); font-size: 0.95rem; margin-bottom: 12px; }
+        .startup-box ol { padding-left: 20px; }
+        .startup-box li { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 6px; }
+        .startup-box li strong { color: var(--text); }
+
+        footer {
+            text-align: center;
+            margin-top: 70px;
+            color: var(--text-muted);
+            font-size: 0.78rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-header">
+    <h1>Mapeamento Completo – <span>Doutor IA Automação</span></h1>
+    <p>Documento técnico-visual de todas as partes do sistema · Gerado em 20/03/2026</p>
+</div>
+
+<div class="sections">
+
+    <!-- 1. ESTRUTURA DE ARQUIVOS -->
+    <section>
+        <div class="section-title">📁 1 — Estrutura de Arquivos do Projeto</div>
+        <div class="grid grid-3">
+
+            <div class="card">
+                <h4>⚙️ Backend Python</h4>
+                <div class="file-badge orange">c:\Antigravity\main.py</div>
+                <p>Cérebro do sistema. Servidor FastAPI com todos os endpoints da API, lógica de automação, filtros, integração ClickUp e controle de estado global.</p>
+                <br>
+                <div class="file-badge orange">c:\Antigravity\process_files.py</div>
+                <p>Script standalone legado. Contém funções isoladas (IA, glossário, ClickUp) que hoje o <code>main.py</code> executa diretamente de forma integrada.</p>
+            </div>
+
+            <div class="card">
+                <h4>🌐 Frontend Web</h4>
+                <div class="file-badge">c:\Antigravity\static\index.html</div>
+                <p>Estrutura HTML do Dashboard. Define todos os painéis, seções, tabelas e os 5 nós do editor de fluxo (estilo N8n).</p>
+                <br>
+                <div class="file-badge">c:\Antigravity\static\css\style.css</div>
+                <p>Toda a estética do sistema: cores, glassmorphism, layout dividido, badges, botões e animações.</p>
+                <br>
+                <div class="file-badge">c:\Antigravity\static\js\app.js</div>
+                <p>Lógica do frontend: polling em tempo real, atualização do gráfico, alternância de painéis de nó, carregamento e salvamento de configurações.</p>
+            </div>
+
+            <div class="card">
+                <h4>📄 Dados &amp; Configuração</h4>
+                <div class="file-badge orange">c:\Antigravity\.env</div>
+                <p>Arquivo de variáveis de ambiente. Contém todas as credenciais e caminhos de pasta. <strong style="color:var(--red)">Não compartilhar.</strong></p>
+                <br>
+                <div class="file-badge">c:\Antigravity\glossary.json</div>
+                <p>Base de dados com 900+ pares <code>["DE", "PARA"]</code>. Usado para substituição de termos técnicos após o processamento IA.</p>
+                <br>
+                <div class="file-badge">c:\Antigravity\prompt_ia.txt</div>
+                <p>Engenharia de prompt enviada ao modelo Groq. Define o comportamento e a saída esperada para cada PDF processado.</p>
+                <br>
+                <div class="file-badge">c:\Antigravity\inspect_pdf.py</div>
+                <p>Script utilitário para inspecionar texto bruto extraído de PDFs. Uso manual e diagnóstico.</p>
+            </div>
+
+        </div>
+
+        <div style="margin-top: 16px;" class="grid grid-3">
+            <div class="card">
+                <h4>🚀 Scripts de Startup</h4>
+                <div class="file-badge orange">c:\Antigravity\iniciar_invisivel.vbs</div>
+                <p>Inicia o servidor Python <strong>sem janela preta</strong> visível. Copiado para a pasta Startup do Windows para iniciar automaticamente no login.</p>
+                <br>
+                <div class="file-badge">c:\Antigravity\parar_servidor.bat</div>
+                <p>Para o servidor oculto quando necessário. Executa <code>taskkill /F /IM python.exe</code>.</p>
+                <br>
+                <div class="file-badge">c:\Antigravity\iniciar.bat</div>
+                <p>Método antigo: inicia o servidor <em>com</em> janela preta (CMD). Útil para debug e ver erros em tempo real.</p>
+            </div>
+
+            <div class="card" style="grid-column: span 2;">
+                <h4>📌 Pasta de Startup do Windows</h4>
+                <div class="file-badge orange">%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\SchiavoAutomacao.vbs</div>
+                <p>O arquivo <code>iniciar_invisivel.vbs</code> foi automaticamente copiado para esta pasta. Isso garante que o servidor seja iniciado automaticamente toda vez que o Windows for ligado ou quando o usuário fizer login, <strong>sem nenhuma ação manual.</strong></p>
+                <br>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <span class="tag tag-green">✓ Auto-start no Boot</span>
+                    <span class="tag tag-green">✓ Sem janela CMD</span>
+                    <span class="tag tag-orange">Acesso: http://localhost:8000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. FLUXO DE AUTOMAÇÃO -->
+    <section>
+        <div class="section-title">⚡ 2 — Fluxo de Automação (Pipeline)</div>
+        <div class="card">
+            <div class="flow">
+                <div class="flow-step">
+                    <div class="icon">📂</div>
+                    <div class="num">ETAPA 1</div>
+                    <div class="label">Origem</div>
+                    <div class="sub">Lê PDFs da pasta<br>de entrada</div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="icon">📖</div>
+                    <div class="num">ETAPA 2</div>
+                    <div class="label">Extração</div>
+                    <div class="sub">PyMuPDF lê o<br>texto bruto do PDF</div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="icon">🔍</div>
+                    <div class="num">ETAPA 3</div>
+                    <div class="label">Filtro</div>
+                    <div class="sub">Valida veículo<br>e ano do doc.</div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="icon">🧠</div>
+                    <div class="num">ETAPA 4</div>
+                    <div class="label">IA (Groq)</div>
+                    <div class="sub">Organiza texto<br>em Markdown JSON</div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="icon">📝</div>
+                    <div class="num">ETAPA 5</div>
+                    <div class="label">Glossário</div>
+                    <div class="sub">Substitui 900+<br>termos técnicos</div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step" style="border-color: var(--primary);">
+                    <div class="icon">🎯</div>
+                    <div class="num">ETAPA 6</div>
+                    <div class="label">ClickUp</div>
+                    <div class="sub">Cria sub-tarefa<br>anexa PDF + TXT</div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step" style="border-color: var(--green);">
+                    <div class="icon">✅</div>
+                    <div class="num">FIM</div>
+                    <div class="label">Arquivado</div>
+                    <div class="sub">PDF movido para<br>pasta Processados</div>
+                </div>
+            </div>
+
+            <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 220px; background: rgba(220,53,69,0.1); border: 1px solid var(--red); border-radius: 10px; padding: 14px;">
+                    <strong style="color: var(--red); font-size: 0.85rem;">⛔ Desvio: Filtro Barrou</strong>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 6px;">O arquivo vai para a fila <strong>⚠️ Ação Requerida</strong> no dashboard. O usuário decide: <em>Ignorar</em> (re-processa) ou <em>Mover para Revisar</em> (move o arquivo físico).</p>
+                </div>
+                <div style="flex: 1; min-width: 220px; background: rgba(58,143,181,0.1); border: 1px solid var(--blue); border-radius: 10px; padding: 14px;">
+                    <strong style="color: var(--blue); font-size: 0.85rem;">📋 Desvio: Lista de Chassi</strong>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 6px;">PDFs com mais de 100 páginas <em>ou</em> mais de 5 números de chassi são movidos automaticamente para a <strong>pasta Lista de Chassi</strong> sem processamento IA.</p>
+                </div>
+                <div style="flex: 1; min-width: 220px; background: rgba(220,53,69,0.1); border: 1px solid var(--red); border-radius: 10px; padding: 14px;">
+                    <strong style="color: var(--red); font-size: 0.85rem;">⚠️ Desvio: Erro Crítico</strong>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 6px;">Se uma exceção Python ocorrer, o arquivo vai para a fila de revisão com a mensagem de erro exibida no dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MAPA DE BOTÕES -->
+    <section>
+        <div class="section-title">🖱️ 3 — Mapa de Botões e Controles da Interface</div>
+        <div class="grid grid-2">
+
+            <div class="card">
+                <h4>🎛️ Painel de Controles (Topo)</h4>
+                <div class="btn-map">
+                    <div class="btn-row">
+                        <div class="btn-label">
+                            <strong style="color: var(--green);">▶ Iniciar</strong>
+                            <small>id: #btn-start</small>
+                        </div>
+                        <p>Chama <code>POST /api/control?command=start</code>. Ativa o loop de automação que varre a pasta de entrada continuamente.</p>
+                    </div>
+                    <div class="btn-row">
+                        <div class="btn-label">
+                            <strong style="color: var(--text-muted);">⏸ Pausar</strong>
+                            <small>id: #btn-pause</small>
+                        </div>
+                        <p>Chama <code>POST /api/control?command=pause</code>. Sinaliza o loop para parar após o arquivo atual ser concluído.</p>
+                    </div>
+                    <div class="btn-row">
+                        <div class="btn-label">
+                            <strong style="color: var(--red);">🔄 Reiniciar</strong>
+                            <small>id: #btn-reset</small>
+                        </div>
+                        <p>Chama <code>POST /api/reset</code> após confirmação. Limpa histórico, estatísticas, fila de revisão e bypass list. <strong>Não exclui arquivos físicos.</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>⚠️ Painel de Ação Requerida</h4>
+                <div class="btn-map">
+                    <div class="btn-row">
+                        <div class="btn-label">
+                            <strong>Ignorar</strong>
+                            <small>btn-action (branco)</small>
+                        </div>
+                        <p>Chama <code>POST /api/action</code> com <code>action: "ignore"</code>. Adiciona à <em>bypass_list</em> para re-processar ignorando o filtro.</p>
+                    </div>
+                    <div class="btn-row">
+                        <div class="btn-label">
+                            <strong style="color: var(--primary);">Mover Revisar</strong>
+                            <small>btn-action (laranja)</small>
+                        </div>
+                        <p>Chama <code>POST /api/action</code> com <code>action: "revisar"</code>. Move o arquivo físico para a pasta <code>REVISAR_DIR</code>.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="margin-top: 16px;" class="grid grid-2">
+            <div class="card">
+                <h4>⚙️ Nós do Editor de Fluxo</h4>
+                <div class="btn-map">
+                    <div class="btn-row">
+                        <div class="btn-label"><strong>📂 1. Origem</strong><small>data-node="entrada"</small></div>
+                        <p>Configura pastas: Entrada, Processados, Revisar e Lista de Chassi.</p>
+                    </div>
+                    <div class="btn-row">
+                        <div class="btn-label"><strong>🔍 2. Filtro</strong><small>data-node="compatibilidade"</small></div>
+                        <p>Liga/desliga filtro, define veículo-alvo e faixa de ano.</p>
+                    </div>
+                    <div class="btn-row">
+                        <div class="btn-label"><strong>🧠 3. IA</strong><small>data-node="ia"</small></div>
+                        <p>Configura chave Groq, modelo, temperatura e o prompt principal.</p>
+                    </div>
+                    <div class="btn-row">
+                        <div class="btn-label"><strong>📝 4. Glossário</strong><small>data-node="glossario"</small></div>
+                        <p>Tabela editável de substituições DE → PARA com suporte a Regex.</p>
+                    </div>
+                    <div class="btn-row">
+                        <div class="btn-label"><strong>🎯 5. ClickUp</strong><small>data-node="clickup"</small></div>
+                        <p>Configura Token Pessoal, List ID e Parent Task ID do ClickUp.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>💾 Botão Salvar Alterações</h4>
+                <div class="btn-row" style="margin-bottom:14px;">
+                    <div class="btn-label"><strong style="color:var(--primary);">Salvar Alterações do Nó</strong><small>id: #btn-save</small></div>
+                    <p>Salva <strong>tudo de uma vez</strong>: chama <code>POST /api/config</code> com todos os campos dos 5 painéis E <code>POST /api/glossary</code> com as linhas da tabela. Grava permanentemente no <code>.env</code> e no <code>glossary.json</code>.</p>
+                </div>
+                <h4 style="margin-top:16px;">➕ Glossário: + Adicionar Nova Regra</h4>
+                <div class="btn-row">
+                    <div class="btn-label"><strong>+ Nova Regra</strong><small>id: #btn-add-term</small></div>
+                    <p>Adiciona uma nova linha em branco na tabela do glossário.</p>
+                </div>
+                <div class="btn-row" style="margin-top: 8px;">
+                    <div class="btn-label"><strong style="color:var(--red);">✕ X por linha</strong><small>btn-action.failed</small></div>
+                    <p>Remove a linha correspondente do glossário imediatamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. API ENDPOINTS -->
+    <section>
+        <div class="section-title">🔌 4 — Endpoints da API (Servidor FastAPI)</div>
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Método</th>
+                        <th>Rota</th>
+                        <th>O que faz</th>
+                        <th>Retorno</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="tag tag-blue">GET</span></td>
+                        <td><code>/</code></td>
+                        <td>Serve o arquivo <code>index.html</code> – abre o dashboard no navegador.</td>
+                        <td>HTML</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-blue">GET</span></td>
+                        <td><code>/api/state</code></td>
+                        <td>Estado atual: arquivo processando, histórico (últimos 10), fila de revisão e estatísticas. Chamado a cada 200ms pelo frontend.</td>
+                        <td>JSON</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-orange">POST</span></td>
+                        <td><code>/api/control</code></td>
+                        <td>Parâmetro <code>command=start</code> ou <code>pause</code>. Inicia ou para o loop de automação em background.</td>
+                        <td><code>{"status":"ok"}</code></td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-orange">POST</span></td>
+                        <td><code>/api/action</code></td>
+                        <td>Recebe <code>{"file_name": "...", "action": "ignore"|"revisar"}</code>. Processa decisão do usuário.</td>
+                        <td><code>{"status":"ok"}</code></td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-orange">POST</span></td>
+                        <td><code>/api/reset</code></td>
+                        <td>Zera estado completo: histórico, revisão, bypass_list, estatísticas. Para a automação.</td>
+                        <td><code>{"status":"ok"}</code></td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-blue">GET</span></td>
+                        <td><code>/api/config</code></td>
+                        <td>Retorna todas as configurações do <code>.env</code> e conteúdo do <code>prompt_ia.txt</code>.</td>
+                        <td>JSON</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-orange">POST</span></td>
+                        <td><code>/api/config</code></td>
+                        <td>Salva configurações no <code>.env</code> e atualiza o <code>prompt_ia.txt</code>. Recarrega dotenv automaticamente.</td>
+                        <td><code>{"status":"updated"}</code></td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-blue">GET</span></td>
+                        <td><code>/api/glossary</code></td>
+                        <td>Retorna o conteúdo completo do <code>glossary.json</code> como array de pares.</td>
+                        <td>JSON Array</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-orange">POST</span></td>
+                        <td><code>/api/glossary</code></td>
+                        <td>Sobrescreve o <code>glossary.json</code> com os dados enviados pelo frontend.</td>
+                        <td><code>{"status":"updated"}</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 5. FILTRO INTELIGENTE -->
+    <section>
+        <div class="section-title">🔍 5 — Filtro Inteligente de Veículo e Ano</div>
+        <div class="card">
+            <p style="margin-bottom: 16px; font-size:0.85rem; color:var(--text-muted);">
+                Função <code>check_vehicle_compatibility(text, target, year_range_str)</code> em <strong>main.py · linha 74</strong>
+            </p>
+            <div class="grid grid-3">
+                <div style="background: rgba(40,167,69,0.1); border: 1px solid var(--green); border-radius: 10px; padding: 14px;">
+                    <strong style="color: var(--green); font-size:0.85rem;">✅ PASSA (compatível)</strong>
+                    <ul style="margin-top: 8px;">
+                        <li>Menciona o veículo-alvo (nome completo ou só o modelo)</li>
+                        <li>Não contém nenhum ano no texto</li>
+                        <li>Não menciona nenhum outro veículo conhecido</li>
+                        <li>Ano presente e dentro da faixa configurada</li>
+                    </ul>
+                </div>
+                <div style="background: rgba(220,53,69,0.1); border: 1px solid var(--red); border-radius: 10px; padding: 14px;">
+                    <strong style="color: var(--red); font-size:0.85rem;">❌ BARRA (incompatível)</strong>
+                    <ul style="margin-top: 8px;">
+                        <li>Ano encontrado e FORA da faixa configurada</li>
+                        <li>Outro modelo de carro detectado sem menção ao alvo</li>
+                    </ul>
+                </div>
+                <div style="background: rgba(58,143,181,0.1); border: 1px solid var(--blue); border-radius: 10px; padding: 14px;">
+                    <strong style="color: var(--blue); font-size:0.85rem;">🔄 PASSA (bypass)</strong>
+                    <ul style="margin-top: 8px;">
+                        <li>Usuário clicou em "Ignorar" no painel de revisão</li>
+                        <li>Filtro desativado no painel do Nó 2</li>
+                    </ul>
+                </div>
+            </div>
+            <p style="margin-top: 16px; font-size: 0.8rem; color: var(--text-muted);">
+                🧠 <strong>Inteligência de Matching:</strong> Normaliza o texto (remove acentos, lowercase) e extrai o <em>modelo principal</em> do veículo-alvo. Ex: "Fiat Argo" → busca também por "argo" isolado. Detecta anos com regex <code>\b(19[5-9]\d|20[0-9]\d)\b</code>.
+            </p>
+        </div>
+    </section>
+
+    <!-- 6. VARIÁVEIS DE AMBIENTE -->
+    <section>
+        <div class="section-title">🔑 6 — Variáveis de Ambiente (.env)</div>
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Variável</th>
+                        <th>Descrição</th>
+                        <th>Editável via Dashboard?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="env-key">GROQ_API_KEY</td><td>Chave de autenticação da API Groq para usar o modelo IA.</td><td><span class="tag tag-green">✓ Nó IA</span></td></tr>
+                    <tr><td class="env-key">AI_MODEL</td><td>Modelo de linguagem Groq a utilizar. Ex: <code>llama-3.3-70b-versatile</code>.</td><td><span class="tag tag-green">✓ Nó IA</span></td></tr>
+                    <tr><td class="env-key">AI_TEMPERATURE</td><td>Temperatura do modelo (0.0 = determinístico, 1.0 = criativo). Padrão: 0.1.</td><td><span class="tag tag-green">✓ Nó IA</span></td></tr>
+                    <tr><td class="env-key">CLICKUP_TOKEN</td><td>Token pessoal do ClickUp (<code>pk_...</code>) para autenticar uploads.</td><td><span class="tag tag-green">✓ Nó ClickUp</span></td></tr>
+                    <tr><td class="env-key">CLICKUP_LIST_ID</td><td>ID da lista do ClickUp onde sub-tarefas serão criadas.</td><td><span class="tag tag-green">✓ Nó ClickUp</span></td></tr>
+                    <tr><td class="env-key">CLICKUP_PARENT_TASK_ID</td><td>ID da tarefa pai no ClickUp. As sub-tarefas ficam aninhadas aqui.</td><td><span class="tag tag-green">✓ Nó ClickUp</span></td></tr>
+                    <tr><td class="env-key">SOURCE_DIR</td><td>Caminho completo da pasta local que o sistema monitora por PDFs.</td><td><span class="tag tag-green">✓ Nó Origem</span></td></tr>
+                    <tr><td class="env-key">PROCESSED_DIR</td><td>Pasta onde PDFs e TXTs são movidos após processamento com sucesso.</td><td><span class="tag tag-green">✓ Nó Origem</span></td></tr>
+                    <tr><td class="env-key">REVISAR_DIR</td><td>Pasta para onde arquivos incompatíveis são movidos manualmente.</td><td><span class="tag tag-green">✓ Nó Origem</span></td></tr>
+                    <tr><td class="env-key">CHASSI_DIR</td><td>Pasta de destino para listas de chassi (PDFs +100 págs. ou +5 chassi).</td><td><span class="tag tag-green">✓ Nó Origem</span></td></tr>
+                    <tr><td class="env-key">TARGET_VEHICLE</td><td>Veículo que o sistema deve identificar nos documentos. Ex: <code>Fiat argo</code>.</td><td><span class="tag tag-green">✓ Nó Filtro</span></td></tr>
+                    <tr><td class="env-key">YEAR_RANGE</td><td>Faixa de anos aceita. Formato: <code>2010-2026</code>. Docs fora da faixa são barrados.</td><td><span class="tag tag-green">✓ Nó Filtro</span></td></tr>
+                    <tr><td class="env-key">ENABLE_FILTER</td><td>Liga/desliga o filtro de veículo. Valores: <code>true</code> ou <code>false</code>.</td><td><span class="tag tag-green">✓ Nó Filtro</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 7. STARTUP AUTOMÁTICO -->
+    <section>
+        <div class="section-title">🖥️ 7 — Como o Servidor Fica Sempre Online</div>
+        <div class="startup-box">
+            <h4>Fluxo de Inicialização Automática</h4>
+            <ol>
+                <li>Windows liga ou usuário faz login.</li>
+                <li>A pasta <strong>Startup</strong> do Windows executa automaticamente <code>SchiavoAutomacao.vbs</code>.</li>
+                <li>O VBScript roda <code>cmd.exe /c python -m uvicorn main:app --host 0.0.0.0 --port 8000</code> com <strong>janela oculta</strong>.</li>
+                <li>O servidor FastAPI sobe invisível em segundo plano na porta 8000.</li>
+                <li>A partir deste momento, <strong><code>http://localhost:8000</code></strong> fica acessível no navegador sem nenhuma ação do usuário.</li>
+                <li>Para parar o servidor manualmente, execute <code>parar_servidor.bat</code>.</li>
+            </ol>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    &copy; 2026 Schiavo – Documento gerado automaticamente pelo Antigravity Assistant · Versão 1.0
+</footer>
+
+</body>
+</html>

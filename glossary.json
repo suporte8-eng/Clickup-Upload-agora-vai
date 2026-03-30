@@ -1,0 +1,2114 @@
+[
+    [
+        "Cabeça do motor",
+        "Cabeçote"
+    ],
+    [
+        "Parte de cima do motor",
+        "Cabeçote"
+    ],
+    [
+        "Tampa de pressão do bloco",
+        "Cabeçote"
+    ],
+    [
+        "Bengala dianteira",
+        "Amortecedor Dianteiro"
+    ],
+    [
+        "Telescópio dianteiro",
+        "Amortecedor Dianteiro"
+    ],
+    [
+        "Peça que segura o ar",
+        "Coletor de Admissão"
+    ],
+    [
+        "Aranha de admissão",
+        "Coletor de Admissão"
+    ],
+    [
+        "Flange de entrada de ar",
+        "Coletor de Admissão"
+    ],
+    [
+        "Aranha de escape",
+        "Coletor de Escape"
+    ],
+    [
+        "Coletor de saída",
+        "Coletor de Escape"
+    ],
+    [
+        "Galeria de exaustão",
+        "Coletor de Escape"
+    ],
+    [
+        "Montante dianteiro",
+        "Manga de Eixo Dianteira"
+    ],
+    [
+        "Ponta de eixo frontal",
+        "Manga de Eixo Dianteira"
+    ],
+    [
+        "Munhão dianteiro",
+        "Manga de Eixo Dianteira"
+    ],
+    [
+        "Montante traseiro",
+        "Manga de Eixo Traseira"
+    ],
+    [
+        "Suporte do cubo traseiro",
+        "Manga de Eixo Traseira"
+    ],
+    [
+        "Bronzina de mancal",
+        "Mancais do Virabrequim"
+    ],
+    [
+        "Casquilho fixo",
+        "Mancais do Virabrequim"
+    ],
+    [
+        "Apoio do eixo de manivelas",
+        "Mancais do Virabrequim"
+    ],
+    [
+        "Braço do pistão",
+        "Bielas"
+    ],
+    [
+        "Haste de conexão",
+        "Bielas"
+    ],
+    [
+        "Coração do motor",
+        "Bomba de Óleo"
+    ],
+    [
+        "Lubrificadora",
+        "Bomba de Óleo"
+    ],
+    [
+        "Pescador de óleo",
+        "Pescador da Bomba de Óleo"
+    ],
+    [
+        "Chupeta do cárter",
+        "Pescador da Bomba de Óleo"
+    ],
+    [
+        "Volante de inércia",
+        "Volante do Motor"
+    ],
+    [
+        "Bolachão do motor",
+        "Volante do Motor"
+    ],
+    [
+        "Prensa de embreagem",
+        "Platô"
+    ],
+    [
+        "Chapéu de chinês",
+        "Platô"
+    ],
+    [
+        "Tampa da embreagem",
+        "Platô"
+    ],
+    [
+        "Bacia de óleo",
+        "Cárter"
+    ],
+    [
+        "Reservatório inferior do motor",
+        "Cárter"
+    ],
+    [
+        "Tampa do ralo de óleo",
+        "Bujão de Drenagem do Cárter"
+    ],
+    [
+        "Parafuso do cárter",
+        "Bujão de Drenagem do Cárter"
+    ],
+    [
+        "Gerador de energia",
+        "Alternador"
+    ],
+    [
+        "Dinamo (antigo)",
+        "Alternador"
+    ],
+    [
+        "Burro de arranque",
+        "Motor de Partida"
+    ],
+    [
+        "Motor de ignição",
+        "Motor de Partida"
+    ],
+    [
+        "Tampa de tucho",
+        "Tampa de Válvulas"
+    ],
+    [
+        "Cobertura do cabeçote",
+        "Tampa de Válvulas"
+    ],
+    [
+        "Suporte dos balancins",
+        "Gaiola dos Balancins"
+    ],
+    [
+        "Borboleta de aceleração",
+        "Corpo de Borboleta"
+    ],
+    [
+        "TBI",
+        "Corpo de Borboleta"
+    ],
+    [
+        "Carcaça do termostato",
+        "Carcaça da Válvula Termostática"
+    ],
+    [
+        "Cavalete de água",
+        "Carcaça da Válvula Termostática"
+    ],
+    [
+        "Engrenagem do comando",
+        "Engrenagens dos Eixos Comando"
+    ],
+    [
+        "Guia da corrente",
+        "Trilho-guia Fixo da Corrente"
+    ],
+    [
+        "Esticador da corrente",
+        "Tensionador da Corrente"
+    ],
+    [
+        "Rolamento de apoio",
+        "Rolamento Auxiliar da Correia Dentada"
+    ],
+    [
+        "Polia da árvore de manivelas",
+        "Polia do Virabrequim"
+    ],
+    [
+        "Capa da correia",
+        "Tampa da Correia Dentada"
+    ],
+    [
+        "Setor de direção",
+        "Caixa de Direção"
+    ],
+    [
+        "Mecanismo de direção",
+        "Caixa de Direção"
+    ],
+    [
+        "Braço axial",
+        "Tirante de Regulagem da Direção (Braço Axial)"
+    ],
+    [
+        "Articulação de direção",
+        "Tirante de Regulagem da Direção (Braço Axial)"
+    ],
+    [
+        "Porca de travamento da barra",
+        "Contraporca do Tirante de Regulagem da Direção"
+    ],
+    [
+        "Terminal de direção",
+        "Ponteira de Direção"
+    ],
+    [
+        "Articulação da coluna",
+        "Eixo Intermediário da Coluna de Direção"
+    ],
+    [
+        "Cruzeta de direção",
+        "Eixo Intermediário da Coluna de Direção"
+    ],
+    [
+        "Timão",
+        "Volante de Direção"
+    ],
+    [
+        "Prato do amortecedor",
+        "Coxim do Amortecedor Dianteiro"
+    ],
+    [
+        "Suporte da torre dianteira",
+        "Coxim do Amortecedor Dianteiro"
+    ],
+    [
+        "Rolamento de roda dianteira",
+        "Cubo de Roda Dianteiro"
+    ],
+    [
+        "Disco de freio frontal",
+        "Disco de Freio Dianteiro"
+    ],
+    [
+        "Sangrador dianteiro",
+        "Parafuso de Sangria do Fluido de Freio Dianteiro"
+    ],
+    [
+        "Mordente de freio",
+        "Pinça de Freio Dianteira"
+    ],
+    [
+        "Cáliper dianteiro",
+        "Pinça de Freio Dianteira"
+    ],
+    [
+        "Suporte da pinça",
+        "Cavalete de Freio Dianteiro"
+    ],
+    [
+        "Tirante da estabilizadora",
+        "Bieletas Dianteiras"
+    ],
+    [
+        "Barra de torção dianteira",
+        "Barra Estabilizadora Dianteira"
+    ],
+    [
+        "Balança dianteira",
+        "Bandeja Dianteira"
+    ],
+    [
+        "Braço oscilante",
+        "Bandeja Dianteira"
+    ],
+    [
+        "Pino esférico",
+        "Pivô da Bandeja Dianteira"
+    ],
+    [
+        "Suporte da torre traseira",
+        "Coxim do Amortecedor Traseiro"
+    ],
+    [
+        "Sangrador traseiro",
+        "Parafuso de Sangria do Fluido de Freio Traseiro"
+    ],
+    [
+        "Bengala traseira",
+        "Amortecedor Traseiro"
+    ],
+    [
+        "Eixo de torção traseiro",
+        "Eixo de Torção"
+    ],
+    [
+        "Balança inferior",
+        "Bandeja Inferior Dianteira"
+    ],
+    [
+        "Balança superior",
+        "Bandeja Superior Dianteira"
+    ],
+    [
+        "Suporte do comando",
+        "Gaiola dos Comandos"
+    ],
+    [
+        "Molas de caminhão",
+        "Feixe de Molas"
+    ],
+    [
+        "Cebolinha de óleo",
+        "Interruptor de Pressão de Óleo"
+    ],
+    [
+        "Sensor de batida",
+        "Sensor de Detonação (KS)"
+    ],
+    [
+        "Cebolão de água",
+        "Sensor de Temperatura da Água (CTS)"
+    ],
+    [
+        "Sensor de oxigênio",
+        "Sensor de Oxigênio (Sonda Lambda)"
+    ],
+    [
+        "Leitor de fase",
+        "Sensor de Fase (CMP)"
+    ],
+    [
+        "Sensor de giro",
+        "Sensor de Rotação (CKP)"
+    ],
+    [
+        "Transformador de ignição",
+        "Bobinas de Ignição"
+    ],
+    [
+        "Dispositivo de centelha",
+        "Velas de Ignição"
+    ],
+    [
+        "Quadro do motor",
+        "Agregado Dianteiro"
+    ],
+    [
+        "Aranha de suspensão",
+        "Agregado Dianteiro"
+    ],
+    [
+        "Diferencial traseiro",
+        "Diferencial Traseiro"
+    ],
+    [
+        "Diferencial frontal",
+        "Diferencial Dianteiro"
+    ],
+    [
+        "Varão de transmissão",
+        "Cardã"
+    ],
+    [
+        "Eixo longitudinal",
+        "Cardã"
+    ],
+    [
+        "Engrenagem de ataque",
+        "Pinhão do Diferencial Dianteiro"
+    ],
+    [
+        "Barra estabilizadora de eixo",
+        "Barra Panhard Traseira"
+    ],
+    [
+        "Hidrodinâmico",
+        "Conversor de Torque"
+    ],
+    [
+        "Câmbio automático",
+        "Transmissão Automática"
+    ],
+    [
+        "Câmbio manual",
+        "Transmissão Manual"
+    ],
+    [
+        "Caixa de marcha",
+        "Transmissão Manual"
+    ],
+    [
+        "Cérebro do câmbio",
+        "Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Serpentina de óleo",
+        "Trocador de Calor do Óleo da Transmissão"
+    ],
+    [
+        "Mancal do cardã",
+        "Suporte Inferior do Eixo Cardã"
+    ],
+    [
+        "Eixo da caixa",
+        "Eixo da Caixa da Direção"
+    ],
+    [
+        "Borracha de impacto",
+        "Batente do Amortecedor Dianteiro"
+    ],
+    [
+        "Algema de mola",
+        "Jumelo"
+    ],
+    [
+        "Abraçadeira de barra",
+        "Abraçadeiras da Barra Estabilizadora Dianteira"
+    ],
+    [
+        "Corpo do motor",
+        "Bloco do Motor"
+    ],
+    [
+        "Correia de acessórios",
+        "Correia Auxiliar"
+    ],
+    [
+        "Correia de poli-v",
+        "Correia Auxiliar"
+    ],
+    [
+        "Correia de tempo",
+        "Correia Dentada"
+    ],
+    [
+        "Braço de comando de direção",
+        "Braço Pitman"
+    ],
+    [
+        "Barra de ligação",
+        "Barra de Ligação da Direção"
+    ],
+    [
+        "Eixo morto",
+        "Eixo Rígido Traseiro"
+    ],
+    [
+        "Sino de câmbio",
+        "Capa Seca da Transmissão"
+    ],
+    [
+        "Martelos do motor",
+        "Balancins do Motor"
+    ],
+    [
+        "Alavanca de marcha",
+        "Trambulador"
+    ],
+    [
+        "Disco de dentes de rotação",
+        "Roda Fônica"
+    ],
+    [
+        "Corta-óleo",
+        "Defletor de Óleo"
+    ],
+    [
+        "Chapa do cárter",
+        "Defletor de Óleo"
+    ],
+    [
+        "Sucção de vácuo",
+        "Bomba de Vácuo"
+    ],
+    [
+        "Burrinho de freio",
+        "Cilindro de Freio"
+    ],
+    [
+        "Motor de coluna elétrica",
+        "Motor da Direção Elétrica"
+    ],
+    [
+        "Motor de freio de mão",
+        "Atuador do Freio de Estacionamento"
+    ],
+    [
+        "Protetor de carcaça",
+        "Protetor do Cárter"
+    ],
+    [
+        "Sensor de vácuo do coletor",
+        "Sensor de Pressão Absoluta (MAP)"
+    ],
+    [
+        "Bengala de suspensão",
+        "Telescópio"
+    ],
+    [
+        "Galeria de bicos",
+        "Flauta de Combustível"
+    ],
+    [
+        "Resfriador de ar",
+        "Intercooler"
+    ],
+    [
+        "Computador do câmbio",
+        "Módulo de Controle da Transmissão (TCM)"
+    ],
+    [
+        "Suporte do coxim",
+        "Suporte do Coxim do Motor"
+    ],
+    [
+        "Damper de volante",
+        "Disco de Amortecimento do Volante do Motor (Damper)"
+    ],
+    [
+        "Bomba de alta",
+        "Bomba de Alta Pressão de Combustível"
+    ],
+    [
+        "Bolsa de ar",
+        "Mola Pneumática (Bolsa de Ar)"
+    ],
+    [
+        "Esticador de ar",
+        "Mola Pneumática (Bolsa de Ar)"
+    ],
+    [
+        "Copo de óleo",
+        "Filtro de Óleo"
+    ],
+    [
+        "Polia variável",
+        "Variador de fase do Eixo Comando"
+    ],
+    [
+        "Sensor de pressão do barril",
+        "Sensor de Pressão do Óleo"
+    ],
+    [
+        "Pilha do carro",
+        "Bateria"
+    ],
+    [
+        "Termostato",
+        "Válvula Termostática"
+    ],
+    [
+        "Sensor de entrada de marcha",
+        "Sensor de Rotação do Eixo de Entrada da Transmissão"
+    ],
+    [
+        "Travas de comando",
+        "Travas de Encosto dos Eixos Comando"
+    ],
+    [
+        "Acoplamento 4x4",
+        "Embreagem do Haldex"
+    ],
+    [
+        "Garfo de embreagem do câmbio",
+        "Atuador de Embreagem da Transmissão"
+    ],
+    [
+        "Janela de embreagem",
+        "Tampa de Inspeção da Embreagem"
+    ],
+    [
+        "Filtro de ar-condicionado",
+        "Filtro Secador"
+    ],
+    [
+        "Válvula de pressão",
+        "Válvula Reguladora de Pressão"
+    ],
+    [
+        "Solenoide de troca",
+        "Solenoide On/Off"
+    ],
+    [
+        "Bilha do corpo de válvulas",
+        "Esfera do Corpo de Válvulas"
+    ],
+    [
+        "Bronzina de comando",
+        "Mancais dos Comandos"
+    ],
+    [
+        "Casquilho do comando",
+        "Mancais dos Comandos"
+    ],
+    [
+        "Carcaça superior do cabeçote",
+        "Gaiola dos Comandos"
+    ],
+    [
+        "Guia da corrente de distribuição",
+        "Trilho-guia Móvel da Corrente"
+    ],
+    [
+        "Sabonete da corrente",
+        "Trilho-guia Móvel da Corrente"
+    ],
+    [
+        "Guia de nylon da corrente",
+        "Trilho-guia Móvel da Corrente"
+    ],
+    [
+        "Guia de cima da corrente",
+        "Guia Superior da Corrente"
+    ],
+    [
+        "Apoio superior da distribuição",
+        "Guia Superior da Corrente"
+    ],
+    [
+        "Esticador da correia de acessórios",
+        "Tensionador da Correia Auxiliar"
+    ],
+    [
+        "Tensionador da poli-v",
+        "Tensionador da Correia Auxiliar"
+    ],
+    [
+        "Rolamento guia da poli-v",
+        "Rolamento da Correia Auxiliar"
+    ],
+    [
+        "Polia louca da correia externa",
+        "Rolamento da Correia Auxiliar"
+    ],
+    [
+        "Capa da distribuição",
+        "Tampa da Correia Dentada"
+    ],
+    [
+        "Protetor da correia de tempo",
+        "Tampa da Correia Dentada"
+    ],
+    [
+        "Tampa da frente do motor (corrente)",
+        "Tampa da Corrente Sincronizadora"
+    ],
+    [
+        "Capa da corrente de ferro",
+        "Tampa da Corrente Sincronizadora"
+    ],
+    [
+        "Proteção da correia de acessórios",
+        "Tampa da Correia Auxiliar"
+    ],
+    [
+        "Braço de direção",
+        "Tirante de Regulagem da Direção (Braço Axial)"
+    ],
+    [
+        "Articulação interna da caixa",
+        "Tirante de Regulagem da Direção (Braço Axial)"
+    ],
+    [
+        "Barra axial de direção",
+        "Tirante de Regulagem da Direção (Braço Axial)"
+    ],
+    [
+        "Ponteira de setor",
+        "Ponteira de Direção"
+    ],
+    [
+        "Terminal de braço de direção",
+        "Ponteira de Direção"
+    ],
+    [
+        "Coluna de direção elétrica",
+        "Coluna de Direção"
+    ],
+    [
+        "Árvore de direção",
+        "Coluna de Direção"
+    ],
+    [
+        "Timão do motorista",
+        "Volante de Direção"
+    ],
+    [
+        "Rolamento da torre dianteira",
+        "Coxim do Amortecedor Dianteiro"
+    ],
+    [
+        "Suporte superior do telescópio",
+        "Coxim do Amortecedor Dianteiro"
+    ],
+    [
+        "Ponta de eixo traseira",
+        "Cubo de Roda Traseiro"
+    ],
+    [
+        "Cáliper traseiro",
+        "Pinça de Freio Traseira"
+    ],
+    [
+        "Suporte da pinça traseira",
+        "Cavalete de Freio Traseiro"
+    ],
+    [
+        "Cavalo de freio traseiro",
+        "Cavalete de Freio Traseiro"
+    ],
+    [
+        "Roda de trás",
+        "Roda Traseira"
+    ],
+    [
+        "Aro traseiro",
+        "Roda Traseira"
+    ],
+    [
+        "Estabilizador traseiro",
+        "Bieletas Traseiras"
+    ],
+    [
+        "Tirante traseiro",
+        "Bieletas Traseiras"
+    ],
+    [
+        "Vergalhão da estabilizadora traseira",
+        "Bieletas Traseiras"
+    ],
+    [
+        "Ferro da estabilizadora traseira",
+        "Barra Estabilizadora Traseira"
+    ],
+    [
+        "Balança traseira",
+        "Bandeja Traseira"
+    ],
+    [
+        "Braço de controle traseiro",
+        "Bandeja Traseira"
+    ],
+    [
+        "Leque traseiro",
+        "Bandeja Traseira"
+    ],
+    [
+        "Pino esférico traseiro",
+        "Pivô da Bandeja Traseira"
+    ],
+    [
+        "Articulação da bandeja traseira",
+        "Pivô da Bandeja Traseira"
+    ],
+    [
+        "Amortecedor de trás",
+        "Amortecedor Traseiro"
+    ],
+    [
+        "Bengala traseira",
+        "Amortecedor Traseiro"
+    ],
+    [
+        "Lataria",
+        "Carroceria"
+    ],
+    [
+        "Monobloco",
+        "Carroceria"
+    ],
+    [
+        "Estrutura de longarinas",
+        "Chassi"
+    ],
+    [
+        "Panela de freio traseira",
+        "Tambor de Freio"
+    ],
+    [
+        "Campana de freio",
+        "Tambor de Freio"
+    ],
+    [
+        "Eixo de torção da suspensão",
+        "Eixo de Torção"
+    ],
+    [
+        "Eixo traseiro estrutural",
+        "Eixo de Torção"
+    ],
+    [
+        "Balança de baixo frontal",
+        "Bandeja Inferior Dianteira"
+    ],
+    [
+        "Balança de cima frontal",
+        "Bandeja Superior Dianteira"
+    ],
+    [
+        "Balança de baixo traseira",
+        "Bandeja Inferior Traseira"
+    ],
+    [
+        "Protetor de poeira do freio traseiro",
+        "Espelho do Freio Traseiro"
+    ],
+    [
+        "Suporte do comando de válvulas",
+        "Gaiola do Comando"
+    ],
+    [
+        "Braço de cima dianteiro",
+        "Braço Superior da Suspensão Dianteira"
+    ],
+    [
+        "Braço de baixo dianteiro",
+        "Braço Inferior da Suspensão Dianteira"
+    ],
+    [
+        "Braço de tração dianteiro",
+        "Braço Longitudinal da Suspensão Dianteira"
+    ],
+    [
+        "Braço de cima traseiro",
+        "Braço Superior da Suspensão Traseira"
+    ],
+    [
+        "Braço de baixo traseiro",
+        "Braço Inferior da Suspensão Traseira"
+    ],
+    [
+        "Braço de tração traseiro",
+        "Braço Longitudinal da Suspensão Traseira"
+    ],
+    [
+        "Molas de feixe",
+        "Feixe de Molas"
+    ],
+    [
+        "Molas de caminhonete",
+        "Feixe de Molas"
+    ],
+    [
+        "Elásticos da suspensão",
+        "Feixe de Molas"
+    ],
+    [
+        "Cebolinha do óleo",
+        "Interruptor de Pressão de Óleo"
+    ],
+    [
+        "Sensor de batida de pino",
+        "Sensor de Detonação (KS)"
+    ],
+    [
+        "Sensor de",
+        "Sensor de Detonação (KS)"
+    ],
+    [
+        "Plugue eletrônico da água",
+        "Sensor de Temperatura da Água (CTS)"
+    ],
+    [
+        "Sensor térmico do líquido",
+        "Sensor de Temperatura da Água (CTS)"
+    ],
+    [
+        "Sensor de fase do comando",
+        "Sensor de Fase (CMP)"
+    ],
+    [
+        "Sensor de sincronismo superior",
+        "Sensor de Fase (CMP)"
+    ],
+    [
+        "Sensor de giro do motor",
+        "Sensor de Rotação (CKP)"
+    ],
+    [
+        "Sensor do vira",
+        "Sensor de Rotação (CKP)"
+    ],
+    [
+        "Caneta de ignição",
+        "Bobinas de Ignição"
+    ],
+    [
+        "Bobina tipo lápis",
+        "Bobinas de Ignição"
+    ],
+    [
+        "Vela de ignição",
+        "Velas de Ignição"
+    ],
+    [
+        "Quadro do motor dianteiro",
+        "Agregado Dianteiro"
+    ],
+    [
+        "Berço do motor dianteiro",
+        "Agregado Dianteiro"
+    ],
+    [
+        "Quadro traseiro",
+        "Agregado Traseiro"
+    ],
+    [
+        "Parafuso de ralo do diferencial",
+        "Bujão de Drenagem do Diferencial Dianteiro"
+    ],
+    [
+        "Parafuso de enchimento do diferencial",
+        "Bujão de Abastecimento do Diferencial Dianteiro"
+    ],
+    [
+        "Árvore de transmissão longitudinal",
+        "Cardã"
+    ],
+    [
+        "Varão de tração",
+        "Cardã"
+    ],
+    [
+        "Carcaça do diferencial dianteiro",
+        "Caixa do Diferencial Dianteiro"
+    ],
+    [
+        "Engrenagem grande do diferencial",
+        "Coroa do Diferencial Dianteiro"
+    ],
+    [
+        "Prato do diferencial",
+        "Coroa do Diferencial Dianteiro"
+    ],
+    [
+        "Carcaça do diferencial traseiro",
+        "Caixa do Diferencial Traseiro"
+    ],
+    [
+        "Sensor de posição do vira",
+        "CKP"
+    ],
+    [
+        "Chapa do feixe de molas",
+        "Suporte Inferior do Feixe de Molas"
+    ],
+    [
+        "Apoio inferior das molas",
+        "Suporte Inferior do Feixe de Molas"
+    ],
+    [
+        "Eixo de equilíbrio",
+        "Eixo Balanceador"
+    ],
+    [
+        "Eixo contra-rotante",
+        "Eixo Balanceador"
+    ],
+    [
+        "Caixa de marchas",
+        "Caixa de Transmissão"
+    ],
+    [
+        "Câmbio",
+        "Caixa de Transmissão"
+    ],
+    [
+        "Meia-lua do diferencial",
+        "Capas dos Mancais do Diferencial Dianteiro"
+    ],
+    [
+        "Tampa traseira do diferencial",
+        "Tampa do Diferencial Traseiro"
+    ],
+    [
+        "Engrenagem de ataque traseira",
+        "Pinhão do Diferencial Traseiro"
+    ],
+    [
+        "Barra estabilizadora lateral",
+        "Barra Panhard Traseira"
+    ],
+    [
+        "Barra de guia do eixo traseiro",
+        "Barra Panhard Traseira"
+    ],
+    [
+        "Conversor hidrodinâmico",
+        "Conversor de Torque"
+    ],
+    [
+        "Câmbio de correia",
+        "Transmissão Automática (CVT)"
+    ],
+    [
+        "Câmbio de polia variável",
+        "Transmissão Automática (CVT)"
+    ],
+    [
+        "Câmbio mecânico",
+        "Transmissão Manual"
+    ],
+    [
+        "Câmbio de embreagem simples",
+        "Transmissão Automatizada"
+    ],
+    [
+        "Parafuso de óleo do câmbio",
+        "Bujão de Abastecimento da Transmissão"
+    ],
+    [
+        "Tampa seca",
+        "Carcaça da Transmissão"
+    ],
+    [
+        "Panela de óleo do câmbio",
+        "Cárter da Transmissão"
+    ],
+    [
+        "Tampa inferior da caixa",
+        "Cárter da Transmissão"
+    ],
+    [
+        "Cérebro da transmissão",
+        "Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Placa de válvulas",
+        "Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Resfriador de óleo do câmbio",
+        "Trocador de Calor do Óleo da Transmissão"
+    ],
+    [
+        "Radiador de óleo da transmissão",
+        "Trocador de Calor do Óleo da Transmissão"
+    ],
+    [
+        "Coxim do lado da correia",
+        "Coxim do Motor (Lado das Correias)"
+    ],
+    [
+        "Coxim direito do motor",
+        "Coxim Direito do Motor"
+    ],
+    [
+        "Coxim esquerdo do motor",
+        "Coxim Esquerdo do Motor"
+    ],
+    [
+        "Coxim de baixo do motor",
+        "Coxim Inferior do Motor"
+    ],
+    [
+        "Coxim da raquete",
+        "Coxim Inferior do Motor"
+    ],
+    [
+        "Suporte do coxim da correia",
+        "Suporte do Coxim do Motor (Lado das Correias)"
+    ],
+    [
+        "Suporte do coxim esquerdo",
+        "Suporte do Coxim Esquerdo do Motor"
+    ],
+    [
+        "Suporte da base do motor",
+        "Suporte do Coxim do Motor"
+    ],
+    [
+        "Suporte da raquete",
+        "Suporte do Coxim Inferior do Motor"
+    ],
+    [
+        "Calço do motor",
+        "Coxim do Motor"
+    ],
+    [
+        "Coxim de cima do câmbio",
+        "Coxim Superior da Transmissão"
+    ],
+    [
+        "Coxim lateral do câmbio",
+        "Coxim Lateral da Transmissão"
+    ],
+    [
+        "Coxim de baixo do câmbio",
+        "Coxim Inferior da Transmissão"
+    ],
+    [
+        "Suporte da base do câmbio",
+        "Suporte do Coxim da Transmissão"
+    ],
+    [
+        "Calço da caixa de marcha",
+        "Coxim da Transmissão"
+    ],
+    [
+        "Amortecedor do volante",
+        "Disco de Amortecimento do Volante do Motor (Damper)"
+    ],
+    [
+        "Damper do volante",
+        "Disco de Amortecimento do Volante do Motor (Damper)"
+    ],
+    [
+        "Pinhão do setor de direção",
+        "Pinhão da Caixa de Direção"
+    ],
+    [
+        "Bolsa de ar da suspensão",
+        "Mola Pneumática (Bolsa de Ar)"
+    ],
+    [
+        "Bolsão da suspensão",
+        "Mola Pneumática (Bolsa de Ar)"
+    ],
+    [
+        "Carcaça do meio do câmbio",
+        "Carcaça Intermediária da Transmissão"
+    ],
+    [
+        "Engrenagem do comando de válvulas",
+        "Engrenagem do Eixo Comando"
+    ],
+    [
+        "Motor de partida híbrido",
+        "Motor Elétrico Dianteiro (ISG)"
+    ],
+    [
+        "Gerador/Motor elétrico",
+        "Motor Elétrico Dianteiro (ISG)"
+    ],
+    [
+        "Acoplamento 4x4 traseiro",
+        "Haldex"
+    ],
+    [
+        "Sistema de tração integral",
+        "Haldex"
+    ],
+    [
+        "Válvula de respiro do motor",
+        "Válvula Antichamas"
+    ],
+    [
+        "Separador de óleo",
+        "Válvula Antichamas"
+    ],
+    [
+        "Coxim do lado do câmbio",
+        "Coxim do Motor (Lado da Transmissão)"
+    ],
+    [
+        "Copo de óleo",
+        "Filtro de Óleo"
+    ],
+    [
+        "Elemento do óleo",
+        "Filtro de Óleo"
+    ],
+    [
+        "Bronzina do comando de válvulas",
+        "Mancais do Eixo Comando"
+    ],
+    [
+        "Casquilho da árvore de comando",
+        "Mancais do Eixo Comando"
+    ],
+    [
+        "Polia variável de fase",
+        "Variador de fase do Eixo Comando"
+    ],
+    [
+        "Variador de avanço",
+        "Variador de fase do Eixo Comando"
+    ],
+    [
+        "Variador de fase da admissão",
+        "Variador de fase do Eixo Comando de Admissão"
+    ],
+    [
+        "Variador de fase do escape",
+        "Variador de fase do Eixo Comando de Escape"
+    ],
+    [
+        "Variadores de comando",
+        "Variadores de Fase dos Eixos Comando"
+    ],
+    [
+        "Barra anti-torção de baixo",
+        "Barra Anti-Torção Inferior"
+    ],
+    [
+        "Reforço estrutural inferior",
+        "Barra Anti-Torção Inferior"
+    ],
+    [
+        "Suporte do quadro dianteiro",
+        "Suporte do Agregado Dianteiro"
+    ],
+    [
+        "Suporte do quadro traseiro",
+        "Suporte do Agregado Traseiro"
+    ],
+    [
+        "Bengala",
+        "Amortecedor"
+    ],
+    [
+        "Telescópio",
+        "Amortecedor"
+    ],
+    [
+        "Protetor de poeira do freio",
+        "Espelho do Freio"
+    ],
+    [
+        "Chapa do freio",
+        "Espelho do Freio"
+    ],
+    [
+        "Suporte da torre",
+        "Coxim do Amortecedor"
+    ],
+    [
+        "Rolamento do amortecedor",
+        "Coxim do Amortecedor"
+    ],
+    [
+        "Cubo",
+        "Cubo de Roda"
+    ],
+    [
+        "Disco de fricção de freio",
+        "Disco de Freio"
+    ],
+    [
+        "Sangrador",
+        "Parafuso de Sangria do Fluido de Freio"
+    ],
+    [
+        "Mordente",
+        "Pinça de Freio"
+    ],
+    [
+        "Cavalete da pinça",
+        "Cavalete de Freio"
+    ],
+    [
+        "Eixo morto",
+        "Eixo Rígido"
+    ],
+    [
+        "Tirante",
+        "Bieletas"
+    ],
+    [
+        "Vergalhão da suspensão",
+        "Bieletas"
+    ],
+    [
+        "Estabilizador",
+        "Barra Estabilizadora"
+    ],
+    [
+        "Leque",
+        "Bandeja"
+    ],
+    [
+        "Balança de suspensão",
+        "Bandeja"
+    ],
+    [
+        "Articulação da balança",
+        "Pivô da Bandeja"
+    ],
+    [
+        "Balança de baixo",
+        "Bandeja Inferior"
+    ],
+    [
+        "Balança de cima",
+        "Bandeja Superior"
+    ],
+    [
+        "Braço de cima",
+        "Braço Superior da Suspensão"
+    ],
+    [
+        "Braço de baixo",
+        "Braço Inferior da Suspensão"
+    ],
+    [
+        "Braço de tração",
+        "Braço Longitudinal da Suspensão"
+    ],
+    [
+        "Quadro",
+        "Agregado"
+    ],
+    [
+        "Berço",
+        "Agregado"
+    ],
+    [
+        "Conjunto de tração",
+        "Diferencial"
+    ],
+    [
+        "Borracha do amortecedor",
+        "Batente do Amortecedor"
+    ],
+    [
+        "Limitador do amortecedor",
+        "Batente do Amortecedor"
+    ],
+    [
+        "Parafuso do caminho de freio",
+        "Parafuso do Flexível de Freio"
+    ],
+    [
+        "Parafuso oco do freio",
+        "Parafuso do Flexível de Freio"
+    ],
+    [
+        "Suporte do berço",
+        "Suporte do Agregado"
+    ],
+    [
+        "Suporte do gerador",
+        "Suporte do Alternador"
+    ],
+    [
+        "Abraçadeira do setor",
+        "Abraçadeiras da Caixa de Direção"
+    ],
+    [
+        "Parafuso de centro do feixe",
+        "Parafuso Central do Feixe de Mola"
+    ],
+    [
+        "Pino mestre",
+        "Pino do Munhão (Pino Mestre)"
+    ],
+    [
+        "Cavalete de água",
+        "Cavalete d’Água"
+    ],
+    [
+        "Carcaça da termostática",
+        "Cavalete d’Água"
+    ],
+    [
+        "Tampinha do variador",
+        "Tampão do Variador de Fase"
+    ],
+    [
+        "Sensor de pressão do barril",
+        "Sensor de Pressão do Óleo"
+    ],
+    [
+        "Cebolinha de óleo",
+        "Sensor de Pressão do Óleo"
+    ],
+    [
+        "Eixos de equilíbrio",
+        "Eixos Balanceadores"
+    ],
+    [
+        "Acumulador de energia",
+        "Bateria"
+    ],
+    [
+        "Pilha",
+        "Bateria"
+    ],
+    [
+        "Caixa da bateria",
+        "Suporte da Bateria"
+    ],
+    [
+        "Base da bateria",
+        "Suporte da Bateria"
+    ],
+    [
+        "Centro da polia",
+        "Cubo da Polia do Virabrequim"
+    ],
+    [
+        "Solenoide do variador",
+        "Eletroválvula do Variador de Fase"
+    ],
+    [
+        "Válvula de controle de fase",
+        "Eletroválvula do Variador de Fase"
+    ],
+    [
+        "Termostato",
+        "Válvula Termostática"
+    ],
+    [
+        "Sensor de giro da entrada",
+        "Sensor de Rotação do Eixo de Entrada da Transmissão"
+    ],
+    [
+        "Sensor de giro da saída",
+        "Sensor de Rotação do Eixo de Saída da Transmissão"
+    ],
+    [
+        "Calço de encosto do comando",
+        "Travas de Encosto dos Eixos Comando"
+    ],
+    [
+        "Trava da árvore de comando",
+        "Trava de Encosto do Eixo Comando"
+    ],
+    [
+        "Bolacha do diferencial traseiro",
+        "Flange do Diferencial Traseiro"
+    ],
+    [
+        "Tampa de lado do diferencial",
+        "Tampa Lateral do Diferencial Traseiro"
+    ],
+    [
+        "Suporte do diferencial",
+        "Suporte do Diferencial Traseiro"
+    ],
+    [
+        "Tirante dianteiro",
+        "Tirante da Suspensão Dianteira"
+    ],
+    [
+        "Suporte de acessórios",
+        "Suporte dos Órgãos Auxiliares"
+    ],
+    [
+        "Câmbio de embreagem única",
+        "Transmissão Automatizada"
+    ],
+    [
+        "Atuador do robô",
+        "Atuador de Embreagem da Transmissão"
+    ],
+    [
+        "Visor de embreagem",
+        "Tampa de Inspeção da Embreagem"
+    ],
+    [
+        "Garrafa do ar-condicionado",
+        "Filtro Secador"
+    ],
+    [
+        "Desidratador",
+        "Filtro Secador"
+    ],
+    [
+        "Tampa da bomba de água",
+        "Tampa da Bomba d'Água"
+    ],
+    [
+        "Válvula de pressão de óleo",
+        "Válvula Reguladora de Pressão"
+    ],
+    [
+        "Roda dentada do sensor",
+        "Roda Fônica do Sensor de Velocidade do Eixo de Entrada"
+    ],
+    [
+        "Válvula de ajuste",
+        "Válvula de Regulagem"
+    ],
+    [
+        "Válvula de vácuo/ar",
+        "Válvula de Acionamento"
+    ],
+    [
+        "Válvula mestre",
+        "Válvula de Comando"
+    ],
+    [
+        "Válvula de marcha",
+        "Válvula de Mudança"
+    ],
+    [
+        "Válvula de descarga",
+        "Válvula de Alivio"
+    ],
+    [
+        "Válvula de retenção",
+        "Válvula Unidirecional"
+    ],
+    [
+        "Válvula de mão",
+        "Válvula Manual"
+    ],
+    [
+        "Válvula de fim de curso",
+        "Válvula Limitadora"
+    ],
+    [
+        "Bobina elétrica",
+        "Solenoide"
+    ],
+    [
+        "Solenoide liga/desliga",
+        "Solenoide On/Off"
+    ],
+    [
+        "Esfera de aço",
+        "Esfera do Corpo de Válvulas"
+    ],
+    [
+        "Pulmão de pressão",
+        "Acumulador"
+    ],
+    [
+        "Parafuso de óleo da câmara",
+        "Bujão de abastecimento da câmara de controle"
+    ],
+    [
+        "Luva de engate",
+        "Garfo de ligação"
+    ],
+    [
+        "Radiador de ar do turbo",
+        "Intercooler"
+    ],
+    [
+        "Resfriador de ar de admissão",
+        "Intercooler"
+    ],
+    [
+        "Radiador de intercooler",
+        "Intercooler"
+    ],
+    [
+        "Computador do câmbio",
+        "Módulo de Controle da Transmissão (TCM)"
+    ],
+    [
+        "UCE da transmissão",
+        "Módulo de Controle da Transmissão (TCM)"
+    ],
+    [
+        "Centralina do câmbio automático",
+        "Módulo de Controle da Transmissão (TCM)"
+    ],
+    [
+        "Radiador de óleo do motor",
+        "Trocador de Calor de Óleo do Motor"
+    ],
+    [
+        "Resfriador de óleo do bloco",
+        "Trocador de Calor de Óleo do Motor"
+    ],
+    [
+        "Serpentina de óleo do motor",
+        "Trocador de Calor de Óleo do Motor"
+    ],
+    [
+        "Mancal dos comandos",
+        "Suporte dos Comandos"
+    ],
+    [
+        "Cavalete de apoio do comando",
+        "Suporte dos Comandos"
+    ],
+    [
+        "Atuador do robô",
+        "Atuador de Marcha da Transmissão"
+    ],
+    [
+        "Solenoide de engate",
+        "Atuador de Marcha da Transmissão"
+    ],
+    [
+        "Atuador de seleção de marcha",
+        "Atuador de Marcha da Transmissão"
+    ],
+    [
+        "Calço do motor",
+        "Coxim do Motor"
+    ],
+    [
+        "Suporte elástico do motor",
+        "Coxim do Motor"
+    ],
+    [
+        "Coxim de cima da caixa",
+        "Coxim Superior da Transmissão"
+    ],
+    [
+        "Calço superior do câmbio",
+        "Coxim Superior da Transmissão"
+    ],
+    [
+        "Coxim de lado do câmbio",
+        "Coxim Lateral da Transmissão"
+    ],
+    [
+        "Coxim de baixo do câmbio",
+        "Coxim Inferior da Transmissão"
+    ],
+    [
+        "Calço inferior da transmissão",
+        "Coxim Inferior da Transmissão"
+    ],
+    [
+        "Suporte do calço da caixa",
+        "Suporte do Coxim da Transmissão"
+    ],
+    [
+        "Suporte da base da transmissão",
+        "Suporte do Coxim da Transmissão"
+    ],
+    [
+        "Calço da transmissão",
+        "Coxim da Transmissão"
+    ],
+    [
+        "Tampa seca",
+        "Carcaça da Transmissão"
+    ],
+    [
+        "Panela de óleo do câmbio",
+        "Cárter da Transmissão"
+    ],
+    [
+        "Cérebro do câmbio",
+        "Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Placa de válvulas",
+        "Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Tampa do cérebro",
+        "Tampa do Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Resfriador de óleo do câmbio",
+        "Trocador de Calor do Óleo da Transmissão"
+    ],
+    [
+        "Radiador de óleo da transmissão",
+        "Trocador de Calor do Óleo da Transmissão"
+    ],
+    [
+        "Mancal do cardã",
+        "Suporte Inferior do Eixo Cardã"
+    ],
+    [
+        "Eixo da caixa",
+        "Eixo da Caixa da Direção"
+    ],
+    [
+        "Borracha do amortecedor",
+        "Batente do Amortecedor Dianteiro"
+    ],
+    [
+        "Coxim de impacto",
+        "Batente do Amortecedor Dianteiro"
+    ],
+    [
+        "Borracha traseira",
+        "Batente do Amortecedor Traseiro"
+    ],
+    [
+        "Algema de mola",
+        "Jumelo"
+    ],
+    [
+        "Suporte do feixe",
+        "Suporte do Feixe de Molas"
+    ],
+    [
+        "Meia-lua da estabilizadora",
+        "Abraçadeiras da Barra Estabilizadora Traseira"
+    ],
+    [
+        "Meia-lua dianteira",
+        "Abraçadeiras da Barra Estabilizadora Dianteira"
+    ],
+    [
+        "Corpo do motor",
+        "Bloco do Motor"
+    ],
+    [
+        "Correia de acessórios",
+        "Correia Auxiliar"
+    ],
+    [
+        "Correia poli-v",
+        "Correia Auxiliar"
+    ],
+    [
+        "Correia de tempo",
+        "Correia Dentada"
+    ],
+    [
+        "Correia de sincronismo",
+        "Correia Dentada"
+    ],
+    [
+        "Braço de direção",
+        "Braço Pitman"
+    ],
+    [
+        "Barra de ligação",
+        "Barra de Ligação da Direção"
+    ],
+    [
+        "Braço de apoio da direção",
+        "Braço Auxiliar da Direção"
+    ],
+    [
+        "Cebolão",
+        "Interruptor Térmico"
+    ],
+    [
+        "Ponta de eixo frontal",
+        "Ponta de Eixo Dianteira"
+    ],
+    [
+        "Molas de caminhonete",
+        "Feixe de Molas"
+    ],
+    [
+        "Elásticos da suspensão",
+        "Feixe de Molas"
+    ],
+    [
+        "Cebolinha de óleo",
+        "Interruptor de Pressão de Óleo"
+    ],
+    [
+        "Sensor de pressão de óleo",
+        "Interruptor de Pressão de Óleo"
+    ],
+    [
+        "Sensor de batida de pino",
+        "Sensor de Detonação"
+    ],
+    [
+        "Sensor de detonação acústico",
+        "Sensor de Detonação"
+    ],
+    [
+        "Cebolão de temperatura",
+        "Sensor de Temperatura da Água"
+    ],
+    [
+        "Plugue eletrônico da água",
+        "Sensor de Temperatura da Água"
+    ],
+    [
+        "Sonda Lambda",
+        "Sensor de Oxigênio"
+    ],
+    [
+        "Sensor de O2",
+        "Sensor de Oxigênio"
+    ],
+    [
+        "Sensor de fase do motor",
+        "Sensor de Fase"
+    ],
+    [
+        "Sensor de posição do comando",
+        "Sensor de Fase"
+    ],
+    [
+        "Sensor de rotação do motor",
+        "Sensor de Rotação"
+    ],
+    [
+        "Sensor de giro",
+        "Sensor de Rotação"
+    ],
+    [
+        "Bobina lápis",
+        "Bobinas de Ignição"
+    ],
+    [
+        "Transformador de ignição",
+        "Bobinas de Ignição"
+    ],
+    [
+        "Vela de motor",
+        "Velas de Ignição"
+    ],
+    [
+        "Quadro do motor dianteiro",
+        "Agregado Dianteiro"
+    ],
+    [
+        "Berço do motor dianteiro",
+        "Agregado Dianteiro"
+    ],
+    [
+        "Quadro traseiro",
+        "Agregado Traseiro"
+    ],
+    [
+        "Berço da suspensão traseira",
+        "Agregado Traseiro"
+    ],
+    [
+        "Diferencial de trás",
+        "Diferencial Traseiro"
+    ],
+    [
+        "Diferencial da frente",
+        "Diferencial Dianteiro"
+    ],
+    [
+        "Bujão de ralo frontal",
+        "Bujão de Drenagem do Diferencial Dianteiro"
+    ],
+    [
+        "Bujão de nível frontal",
+        "Bujão de Abastecimento do Diferencial Dianteiro"
+    ],
+    [
+        "Bujão de ralo traseiro",
+        "Bujão de Drenagem do Diferencial Traseiro"
+    ],
+    [
+        "Câmbio robotizado",
+        "Transmissão Automatizada"
+    ],
+    [
+        "Câmbio de embreagem simples",
+        "Transmissão Automatizada"
+    ],
+    [
+        "Parafuso de óleo da caixa",
+        "Bujão de Abastecimento da Transmissão"
+    ],
+    [
+        "Dreno do câmbio",
+        "Bujão de Drenagem da Transmissão"
+    ],
+    [
+        "Nível da caixa",
+        "Bujão de Verificação de Nível da Transmissão"
+    ],
+    [
+        "Carcaça do câmbio",
+        "Carcaça da Transmissão"
+    ],
+    [
+        "Capa seca",
+        "Carcaça da Transmissão"
+    ],
+    [
+        "Panela de óleo do câmbio",
+        "Cárter da Transmissão"
+    ],
+    [
+        "Tampa inferior da caixa",
+        "Cárter da Transmissão"
+    ],
+    [
+        "Cérebro do câmbio",
+        "Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Placa de válvulas",
+        "Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Tampa do cérebro",
+        "Tampa do Corpo de Válvulas da Transmissão"
+    ],
+    [
+        "Resfriador de óleo do câmbio",
+        "Trocador de Calor do Óleo da Transmissão"
+    ],
+    [
+        "Radiador de óleo da transmissão",
+        "Trocador de Calor do Óleo da Transmissão"
+    ],
+    [
+        "Mancal do cardã",
+        "Suporte Inferior do Eixo Cardã"
+    ],
+    [
+        "Rolamento de centro do cardã",
+        "Suporte Inferior do Eixo Cardã"
+    ],
+    [
+        "Cambota",
+        "Virabrequim"
+    ],
+    [
+        "Árvore de manivelas",
+        "Virabrequim"
+    ],
+    [
+        "Eixo da caixa",
+        "Eixo da Caixa da Direção"
+    ],
+    [
+        "Varão da direção",
+        "Eixo da Caixa da Direção"
+    ],
+    [
+        "Borracha do amortecedor",
+        "Batente do Amortecedor Dianteiro"
+    ],
+    [
+        "Limitador do amortecedor dianteiro",
+        "Batente do Amortecedor Dianteiro"
+    ],
+    [
+        "Borracha traseira",
+        "Batente do Amortecedor Traseiro"
+    ],
+    [
+        "Limitador traseiro",
+        "Batente do Amortecedor Traseiro"
+    ],
+    [
+        "Algema de mola",
+        "Jumelo"
+    ],
+    [
+        "Abraçadeira da estabilizadora dianteira",
+        "Abraçadeiras da Barra Estabilizadora Dianteira"
+    ],
+    [
+        "Meia lua da barra",
+        "Abraçadeiras da Barra Estabilizadora Dianteira"
+    ],
+    [
+        "Corpo do motor",
+        "Bloco do Motor"
+    ],
+    [
+        "Correia de acessórios",
+        "Correia Auxiliar"
+    ],
+    [
+        "Correia poli v",
+        "Correia Auxiliar"
+    ],
+    [
+        "Correia de tempo",
+        "Correia Dentada"
+    ],
+    [
+        "Correia de sincronismo",
+        "Correia Dentada"
+    ],
+    [
+        "Braço de direção",
+        "Braço Pitman"
+    ],
+    [
+        "Barra de ligação",
+        "Barra de Ligação da Direção"
+    ],
+    [
+        "Braço de apoio da direção",
+        "Braço Auxiliar da Direção"
+    ],
+    [
+        "Cebolão",
+        "Interruptor Térmico"
+    ],
+    [
+        "Sensor térmico de ventoinha",
+        "Interruptor Térmico"
+    ],
+    [
+        "Ponta de eixo frontal",
+        "Ponta de Eixo Dianteira"
+    ],
+    [
+        "Bloco de baixo",
+        "Bloco Inferior"
+    ],
+    [
+        "Eixo morto",
+        "Eixo Rígido Traseiro"
+    ],
+    [
+        "Sino de câmbio",
+        "Capa Seca da Transmissão"
+    ],
+    [
+        "Martelos do motor",
+        "Balancins do Motor"
+    ],
+    [
+        "Retentor frontal",
+        "Flange Dianteiro do Virabrequim"
+    ],
+    [
+        "Retentor traseiro",
+        "Flange Traseiro do Virabrequim"
+    ],
+    [
+        "Alavanca de marcha",
+        "Trambulador"
+    ],
+    [
+        "Mecanismo de seleção",
+        "Trambulador"
+    ],
+    [
+        "Roda dentada do sensor",
+        "Roda Fônica"
+    ],
+    [
+        "Disco de pulsos",
+        "Roda Fônica"
+    ],
+    [
+        "Corta óleo",
+        "Defletor de Óleo"
+    ],
+    [
+        "Chapa do cárter",
+        "Defletor de Óleo"
+    ],
+    [
+        "Chapa do bloco",
+        "Sobrecárter"
+    ],
+    [
+        "Cilindro de roda",
+        "Cilindro de Freio"
+    ],
+    [
+        "Motor de coluna elétrica",
+        "Motor da Direção Elétrica"
+    ],
+    [
+        "Motor de freio de mão",
+        "Atuador do Freio de Estacionamento"
+    ],
+    [
+        "Parafuso do caninho de freio dianteiro",
+        "Parafuso do Flexível de Freio Dianteiro"
+    ],
+    [
+        "Parafuso do caninho de freio traseiro",
+        "Parafuso do Flexível de Freio Traseiro"
+    ],
+    [
+        "Janela de sincronismo",
+        "Bujão do Orifício de Acesso à Referência de Sincronismo do Motor"
+    ],
+    [
+        "Sensor de temperatura de óleo",
+        "Sensor de Temperatura de Óleo"
+    ],
+    [
+        "EOT",
+        "Sensor de Temperatura de Óleo"
+    ],
+    [
+        "agregado",
+        "Painel de Instrumentos"
+    ],
+    [
+        "tmaf",
+        "MAF / ACT"
+    ],
+    [
+        "DTCs",
+        "Códigos de falha (DTCs)"
+    ],
+    [
+        "microPod II",
+        "scanner habilitado"
+    ],
+    [
+        "wiTECH 2.0",
+        "scanner habilitado"
+    ],
+    [
+        "voltagem",
+        "Tensão"
+    ],
+    [
+        "HVAC",
+        "ar condicionado (HVAC)"
+    ],
+    [
+        "capuz",
+        "capô"
+    ]
+]
